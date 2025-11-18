@@ -1,1 +1,7 @@
 project_id = "pargjnejcyfbzvaanqqp"
+
+[functions.process-pdf]
+verify_jwt = false
+
+[functions.chat]
+verify_jwt = false

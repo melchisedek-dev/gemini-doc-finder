@@ -57,6 +57,9 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "chat-user": "hsl(var(--chat-bubble-user))",
+        "chat-assistant": "hsl(var(--chat-bubble-assistant))",
+        "pdf-item": "hsl(var(--pdf-item))",
       },
       borderRadius: {
         lg: "var(--radius)",
