@@ -53,7 +53,7 @@ serve(async (req) => {
             "Content-Type": "application/json",
           },
           body: JSON.stringify({
-            model: "text-embedding-3-small",
+            model: "google/text-embedding-004",
             input: chunk,
           }),
         });
